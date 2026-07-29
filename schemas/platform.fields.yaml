@@ -1,0 +1,13 @@
+type: platform
+required:
+  - id
+  - type
+  - name
+  - base_url
+optional:
+  - sources
+notes:
+  id: kebab-case, globally unique
+  base_url: canonical profile base URL (without trailing slash)
+  sources: public URLs used to verify data
+

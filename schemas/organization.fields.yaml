@@ -1,0 +1,19 @@
+type: organization
+required:
+  - id
+  - type
+  - name
+optional:
+  - short_name
+  - kind
+  - website
+  - party
+  - profiles
+  - sources
+notes:
+  id: kebab-case, globally unique
+  kind: category such as ministry or parliamentary-group
+  party: optional reference to parties/<id>.yaml
+  profiles: list of social profiles with platform reference
+  sources: public URLs used to verify data
+

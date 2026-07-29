@@ -1,0 +1,12 @@
+id: party-id
+type: party
+name: Party Name
+short_name: PARTY
+website: https://www.example.org
+profiles:
+  - platform: x
+    username: partyname
+    url: https://x.com/partyname
+sources:
+  - https://example.org/public-source
+

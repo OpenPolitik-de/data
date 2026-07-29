@@ -1,0 +1,12 @@
+id: nachname-vorname
+type: person
+name: Vorname Nachname
+party: party-id
+roles:
+  - role-id
+profiles:
+  - platform: instagram
+    username: username
+    url: https://instagram.com/username
+sources:
+  - https://example.org/public-source

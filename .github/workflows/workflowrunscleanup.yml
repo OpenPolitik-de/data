@@ -1,0 +1,42 @@
+name: Workflow runs cleanup
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  stale:
+    name: 🧹 Clean up all old GitHub Actions workflow runs
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: 🧹 Cleanup cancelled and skipped workflow runs older than 1 day
+        uses: dmvict/clean-workflow-runs@767ab3d12f7880826d993451f264ddc8036c9941 # v1.2.2
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          run_conclusions: |
+            cancelled
+            skipped
+          save_period: 1
+          save_min_runs_number: 0
+
+      - name: 🧹 Cleanup successful workflow runs
+        uses: dmvict/clean-workflow-runs@767ab3d12f7880826d993451f264ddc8036c9941 # v1.2.2
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          run_conclusions: |
+            success
+          save_period: 7
+          save_min_runs_number: 1
+
+      - name: 🧹 Cleanup all old workflow runs older than 30 days
+        uses: dmvict/clean-workflow-runs@767ab3d12f7880826d993451f264ddc8036c9941 # v1.2.2
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          save_period: 30
+          save_min_runs_number: 1

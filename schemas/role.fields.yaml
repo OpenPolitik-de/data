@@ -1,0 +1,13 @@
+type: role
+required:
+  - id
+  - type
+  - name
+optional:
+  - description
+  - sources
+notes:
+  id: kebab-case, globally unique
+  description: short definition of the role scope
+  sources: public URLs used to verify data
+

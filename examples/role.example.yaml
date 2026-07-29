@@ -1,0 +1,7 @@
+id: role-id
+type: role
+name: Role Name
+description: Short role description
+sources:
+  - https://example.org/public-source
+

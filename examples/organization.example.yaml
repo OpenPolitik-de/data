@@ -1,0 +1,14 @@
+id: organization-id
+type: organization
+name: Organization Name
+short_name: ORG
+kind: ministry
+website: https://www.example.org
+party: party-id
+profiles:
+  - platform: instagram
+    username: organizationname
+    url: https://instagram.com/organizationname
+sources:
+  - https://example.org/public-source
+

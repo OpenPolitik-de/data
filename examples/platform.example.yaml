@@ -1,0 +1,7 @@
+id: platform-id
+type: platform
+name: Platform Name
+base_url: https://example.com
+sources:
+  - https://example.org/public-source
+

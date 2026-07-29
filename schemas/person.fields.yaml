@@ -1,0 +1,17 @@
+type: person
+required:
+  - id
+  - type
+  - name
+optional:
+  - party
+  - roles
+  - profiles
+  - sources
+notes:
+  id: kebab-case, globally unique
+  party: references parties/<id>.yaml
+  roles: list of role IDs from roles/<id>.yaml
+  profiles: list of social profiles with platform reference
+  sources: public URLs used to verify data
+

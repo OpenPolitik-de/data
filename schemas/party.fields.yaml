@@ -1,0 +1,15 @@
+type: party
+required:
+  - id
+  - type
+  - name
+optional:
+  - short_name
+  - website
+  - profiles
+  - sources
+notes:
+  id: kebab-case, globally unique
+  profiles: list of social profiles with platform reference
+  sources: public URLs used to verify data
+
